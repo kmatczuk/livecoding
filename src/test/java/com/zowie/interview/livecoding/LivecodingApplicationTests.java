@@ -6,7 +6,7 @@ import org.springframework.boot.test.context.SpringBootTest;
 @SpringBootTest
 class LivecodingApplicationTests {
 
-	@Test
+    @Test
 	void contextLoads() {
 	}
 
