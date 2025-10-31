@@ -1,4 +1,4 @@
-package com.zowie.interview.livecoding;
+package com.zowie.interview.livecoding.earthquake;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.springframework.boot.test.context.SpringBootTest;

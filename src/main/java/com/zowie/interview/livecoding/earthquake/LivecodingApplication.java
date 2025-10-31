@@ -1,4 +1,4 @@
-package com.zowie.interview.livecoding;
+package com.zowie.interview.livecoding.earthquake;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
